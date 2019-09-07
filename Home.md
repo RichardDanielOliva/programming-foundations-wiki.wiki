@@ -5,6 +5,7 @@
   * Understand SOAP services
   * Searching, Error Handling, and Testing in Web Services
   * Documentation, Logging, and Tracing
+  * Secure web services
   * Building RESTful Web Services with JAX-RS
   * Building SOAP Web Services with JAX-WS
 
